@@ -1,0 +1,11 @@
+# Ambiente
+.env
+
+# Logs
+*.log
+
+# VSCode
+.vscode/
+
+# Cache
+.cache/
